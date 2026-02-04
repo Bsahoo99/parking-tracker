@@ -14,7 +14,7 @@ Users submit parking tickets through a form on the home page. Each ticket record
 ## Project Structure
 
 ```
-project-3-django-parking-tracker/
+parking-tracker/
 ├── manage.py
 ├── pyproject.toml
 ├── poetry.lock
